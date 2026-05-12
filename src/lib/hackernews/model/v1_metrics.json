@@ -1,0 +1,18 @@
+{
+  "model_version": "lgbm_v1_2026-05-10",
+  "trained_at": "2026-05-10T12:50:06Z",
+  "corpus_size": 148400,
+  "split": {
+    "kind": "chronological",
+    "train_until": "2025-07-01T00:00:00",
+    "val_until": "2025-12-01T00:00:00"
+  },
+  "metrics": {
+    "spearman_log_score": 0.32623661198616655,
+    "mae_log_score": 1.6517913320286337,
+    "auc_frontpage": 0.6672532000647784,
+    "brier_frontpage": 0.21066912377206498,
+    "precision_at_30": 0.8333333333333334
+  },
+  "notes": "Trained via scripts/hackernews/train_predictor.py. kNN-derived features computed locally via brute-force chunked numpy kNN over the entire corpus, time-causal (neighbor.time < candidate.time) since v2."
+}

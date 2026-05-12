@@ -1,0 +1,32 @@
+{
+  "name": "foresyn-hackernews",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Pixel-faithful Hacker News clone with a virality predictor and live calibration ledger. The engine behind hackernews.foresyn.ai.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "@vercel/og": "^0.6.0",
+    "next": "14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.51.0",
+    "eslint-config-next": "14.0.0",
+    "typescript": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

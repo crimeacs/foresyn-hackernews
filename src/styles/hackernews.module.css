@@ -1,0 +1,1066 @@
+/* hackernews.foresyn.ai — pixel-faithful HN clone styles.
+ * Verdana 10pt, #FF6600 chrome, table-with-cellpadding-2 layout.
+ * The aesthetic is the joke. Don't decorate.
+ */
+
+.root {
+  background: #f6f6ef;
+  color: #000;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10pt;
+  margin: 0;
+  padding: 0;
+}
+
+.frame {
+  /* HN's site is 85ex narrow, but our data tables (predictions, crossovers,
+   * leaderboard) need more horizontal room — pure HN-faithful width forces
+   * 6-column tables to wrap titles into 1-character vertical strips. 110ex
+   * keeps the column feel for body text while letting tables breathe. */
+  max-width: 110ex;
+  margin: 0 auto;
+  background: #f6f6ef;
+}
+
+.frameWide {
+  /* Data pages with wide tables (predictions, leaderboard) can opt in to
+   * an even wider frame. */
+  max-width: 140ex;
+  margin: 0 auto;
+  background: #f6f6ef;
+}
+
+.topbar {
+  background: #ff6600;
+  padding: 2px;
+  font-size: 10pt;
+}
+
+.topbarTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.logoCell {
+  width: 18px;
+  padding: 0 2px;
+  vertical-align: middle;
+}
+
+.logoBox {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #fff;
+  background: #ff6600;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  font-size: 11pt;
+  line-height: 17px;
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+.titleCell {
+  font-weight: bold;
+  vertical-align: middle;
+  padding: 2px;
+}
+
+.titleCell a {
+  color: #000;
+  text-decoration: none;
+}
+
+.navCell {
+  vertical-align: middle;
+  text-align: left;
+  font-size: 10pt;
+}
+
+.navCell a {
+  color: #000;
+  text-decoration: none;
+}
+
+.navCell a:hover {
+  text-decoration: underline;
+}
+
+.pageBody {
+  background: #f6f6ef;
+  padding: 8px 4px;
+}
+
+.itemList {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.itemList tr.item {
+  vertical-align: top;
+}
+
+.itemList td {
+  padding: 2px;
+}
+
+.rank {
+  text-align: right;
+  vertical-align: top;
+  color: #828282;
+  font-size: 10pt;
+  width: 24px;
+  padding-right: 0;
+}
+
+.voteCell {
+  width: 14px;
+  vertical-align: top;
+  padding-top: 2px;
+  text-align: center;
+}
+
+.voteArrow {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 6px solid #999;
+  cursor: default;
+}
+
+.titleLine {
+  font-size: 10pt;
+}
+
+.titleLine a {
+  color: #000;
+  text-decoration: none;
+}
+
+.titleLine a:visited {
+  color: #828282;
+}
+
+.sourceHost {
+  color: #828282;
+  font-size: 8pt;
+}
+
+.sourceHost a {
+  color: #828282;
+}
+
+.subtext {
+  color: #828282;
+  font-size: 7pt;
+  padding-left: 0;
+}
+
+.subtext a {
+  color: #828282;
+  text-decoration: none;
+}
+
+.subtext a:hover {
+  text-decoration: underline;
+}
+
+.predicted {
+  color: #ff6600;
+  font-weight: bold;
+}
+
+.predictedSoft {
+  color: #828282;
+}
+
+.spacer {
+  height: 5px;
+}
+
+.morelink {
+  margin-top: 12px;
+  margin-left: 38px;
+  font-size: 10pt;
+}
+
+.morelink a {
+  color: #000;
+  text-decoration: none;
+}
+
+.morelink a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  border-top: 2px solid #ff6600;
+  margin-top: 12px;
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 8pt;
+  color: #828282;
+}
+
+.footer a {
+  color: #828282;
+}
+
+.footerNote {
+  margin-top: 6px;
+  font-size: 7pt;
+  color: #828282;
+}
+
+/* Item detail page */
+.itemPage {
+  padding: 6px 4px;
+}
+
+.itemTitle {
+  font-size: 10pt;
+}
+
+.itemTitle a {
+  color: #000;
+  text-decoration: none;
+}
+
+.itemMeta {
+  color: #828282;
+  font-size: 7pt;
+  padding-left: 22px;
+}
+
+.itemMeta a {
+  color: #828282;
+  text-decoration: none;
+}
+
+.itemBodyText {
+  color: #000;
+  margin: 8px 0 12px 22px;
+  font-size: 10pt;
+  white-space: pre-wrap;
+}
+
+/* Virality breakdown panel — Foresyn-only addition. Below the fold. */
+.viralityPanel {
+  margin: 18px 0 0 22px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #d6d2c0;
+  font-size: 9pt;
+}
+
+.viralityHead {
+  font-weight: bold;
+  font-size: 9pt;
+  margin-bottom: 6px;
+}
+
+.viralityRow {
+  margin: 3px 0;
+}
+
+.metaTag {
+  display: inline-block;
+  background: #ff6600;
+  color: #fff;
+  padding: 1px 4px;
+  font-size: 7pt;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+.bigScore {
+  font-size: 18pt;
+  color: #ff6600;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+.intervalText {
+  color: #828282;
+  font-size: 8pt;
+}
+
+.neighborTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+}
+
+/* Crossover / data tables: fixed layout + explicit column widths so the
+ * title column actually gets room to breathe. Without this the auto
+ * layout gives every column an equal share of the row and long titles
+ * wrap into 1-character vertical strips. */
+.crossoverTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+  table-layout: fixed;
+}
+
+.crossoverTable td,
+.crossoverTable th {
+  padding: 6px;
+  font-size: 9pt;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.crossoverTable a { color: #000; }
+
+.crossoverTable col.title { width: 44%; }
+.crossoverTable col.pred,
+.crossoverTable col.peak  { width: 9%; }
+.crossoverTable col.scored,
+.crossoverTable col.posted { width: 13%; }
+.crossoverTable col.lead  { width: 12%; }
+
+.neighborTable td {
+  padding: 1px 4px;
+  font-size: 9pt;
+}
+
+.neighborTable a {
+  color: #000;
+}
+
+/* Hero — front page tagline above the submit form */
+.heroBlock {
+  padding: 18px 8px 6px;
+}
+
+.heroTitle {
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 14pt;
+  font-weight: bold;
+  color: #000;
+  line-height: 1.3;
+}
+
+.heroSubtitle {
+  margin: 6px 0 0;
+  font-size: 10pt;
+  color: #444;
+  line-height: 1.4;
+}
+
+.heroSubtitle a {
+  color: #ff6600;
+  text-decoration: none;
+}
+
+.heroSubtitle a:hover {
+  text-decoration: underline;
+}
+
+/* Submit form */
+.submitForm {
+  padding: 4px 4px 14px;
+  font-size: 10pt;
+}
+
+.submitForm table {
+  border-collapse: collapse;
+}
+
+.submitForm td {
+  padding: 4px;
+}
+
+.submitForm input[type="text"], .submitForm textarea {
+  font-family: monospace;
+  font-size: 10pt;
+  padding: 2px;
+  border: 1px solid #828282;
+}
+
+.submitForm input[type="text"] {
+  width: 50ex;
+}
+
+.submitForm textarea {
+  width: 50ex;
+}
+
+.submitForm input[type="submit"], .submitButton {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10pt;
+  padding: 3px 12px;
+  background: #f6f6ef;
+  border: 1px solid #828282;
+  color: #000;
+  cursor: pointer;
+}
+
+.submitForm input[type="submit"]:hover, .submitButton:hover {
+  background: #ffe4cc;
+  border-color: #ff6600;
+}
+
+.submitForm input[type="submit"]:disabled, .submitButton:disabled {
+  background: #eee;
+  color: #828282;
+  cursor: not-allowed;
+}
+
+/* Prominent CTAs on the item page (rewrites + comment simulator) */
+.cta {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10pt;
+  font-weight: bold;
+  padding: 8px 14px;
+  background: #ff6600;
+  color: #fff;
+  border: 1px solid #ff6600;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.cta:hover {
+  background: #e55a00;
+  border-color: #e55a00;
+}
+
+.cta:disabled {
+  background: #ffd5b0;
+  border-color: #ffd5b0;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.submitHelp {
+  font-size: 7pt;
+  color: #828282;
+}
+
+/* Edit & Rescore inline panel on item page */
+.editPanel {
+  margin: 12px 0 0 22px;
+  padding: 8px;
+  background: #fff5e6;
+  border: 1px dashed #ff6600;
+  font-size: 9pt;
+}
+
+.editPanel input[type="text"], .editPanel textarea {
+  font-family: monospace;
+  font-size: 9pt;
+  padding: 2px;
+  border: 1px solid #828282;
+  width: 50ex;
+}
+
+.editPanel textarea {
+  height: 4em;
+}
+
+/* HN-faithful simulated comment thread */
+.simComments {
+  margin: 12px 0;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10pt;
+}
+
+.simHead {
+  font-size: 9pt;
+  color: #828282;
+  margin-bottom: 10px;
+}
+
+.simHead strong {
+  color: #000;
+  font-weight: bold;
+}
+
+.simComment {
+  margin: 8px 0 10px;
+}
+
+.simCommentL1 {
+  margin-left: 30px;  /* HN-style reply indent */
+}
+
+.simMeta {
+  font-size: 8pt;
+  color: #828282;
+  margin-bottom: 1px;
+}
+
+.simMeta a {
+  color: #828282;
+  text-decoration: none;
+}
+
+.simMeta a:hover {
+  text-decoration: underline;
+}
+
+.simArchetype {
+  color: #ff6600;
+  font-size: 8pt;
+  margin-right: 4px;
+}
+
+.simBody {
+  font-size: 10pt;
+  color: #000;
+  white-space: pre-wrap;
+  margin-top: 1px;
+  line-height: 1.4;
+}
+
+.simReply {
+  font-size: 8pt;
+  color: #828282;
+  margin-top: 3px;
+}
+
+.simReply a {
+  color: #828282;
+  text-decoration: none;
+}
+
+.simReply a:hover {
+  text-decoration: underline;
+}
+
+.simSource {
+  margin-top: 4px;
+  padding: 4px 8px;
+  background: #fff;
+  border-left: 2px solid #d6d2c0;
+  font-size: 8pt;
+  color: #444;
+  white-space: pre-wrap;
+}
+
+.simSource em {
+  color: #828282;
+  font-style: normal;
+}
+
+.simVoteCol {
+  display: inline-block;
+  vertical-align: top;
+  width: 14px;
+  text-align: center;
+  margin-right: 4px;
+}
+
+.simVoteArrow {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 6px solid #999;
+}
+
+.simInner {
+  display: inline-block;
+  vertical-align: top;
+  max-width: calc(100% - 22px);
+}
+
+/* Score-change animation */
+.scoreFlash {
+  animation: scoreflash 0.8s ease-out;
+}
+
+@keyframes scoreflash {
+  0% { background-color: #ffd699; }
+  100% { background-color: transparent; }
+}
+
+/* About page — Foresyn-styled but keeps HN chrome.
+   The aesthetic target is news.ycombinator.com/newsguidelines.html: a
+   single column of 10pt Verdana, light borders, no emphasis except where
+   the author wants it. Kill heading inflation. */
+.aboutBody {
+  padding: 12px 8px;
+  font-size: 10pt;
+  line-height: 1.45;
+  font-family: Verdana, Geneva, sans-serif;
+  color: #000;
+  max-width: 80ex;
+}
+
+.aboutBody h2 {
+  font-size: 10pt;
+  font-weight: bold;
+  margin: 18px 0 4px;
+  padding: 0 0 2px;
+  border-bottom: 1px solid #d6d2c0;
+  color: #000;
+}
+
+.aboutBody h2:first-child {
+  margin-top: 4px;
+}
+
+.aboutBody h3 {
+  font-size: 10pt;
+  font-weight: bold;
+  margin: 10px 0 3px;
+}
+
+.aboutBody p {
+  margin: 4px 0 8px;
+  font-size: 10pt;
+}
+
+.aboutBody ol,
+.aboutBody ul {
+  margin: 4px 0 8px;
+  padding-left: 22px;
+  font-size: 10pt;
+}
+
+.aboutBody li {
+  margin: 2px 0;
+}
+
+.aboutBody code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: #eaefe6;
+  padding: 0 4px;
+  font-size: 9.5pt;
+  border-radius: 2px;
+}
+
+.aboutBody a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.aboutBody a:hover {
+  color: #ff6600;
+}
+
+.metricsTable {
+  margin: 6px 0 4px;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+}
+
+.metricsTable td {
+  padding: 2px 14px 2px 0;
+  border-bottom: 1px dotted #d6d2c0;
+  vertical-align: baseline;
+}
+
+.metricsTable td:first-child {
+  font-weight: normal;
+  color: #828282;
+  white-space: nowrap;
+}
+
+.metricsTable td:last-child {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Loading shimmer for predict */
+.loadingPredict {
+  color: #828282;
+  font-style: italic;
+  font-size: 9pt;
+}
+
+/* Error banner */
+.errorBox {
+  margin: 8px 0;
+  padding: 6px 10px;
+  background: #fff5e6;
+  border-left: 3px solid #ff6600;
+  color: #000;
+  font-size: 9pt;
+}
+
+/* Share scorecard — Wordle-grid analogue. The text preview *is* the
+   artifact the user copies, so it has to render legibly in a monospace
+   block with the orange-square emoji surviving copy-paste. */
+.shareCard {
+  margin: 14px 0 6px 22px;
+  padding: 10px 12px;
+  border: 1px solid #d6d2c0;
+  background: #fff;
+  font-size: 9pt;
+}
+.shareTitle {
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 6px;
+}
+.sharePreview {
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  background: #f6f6ef;
+  border: 1px dotted #d6d2c0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9pt;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #000;
+}
+.shareButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.shareBtn {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 9pt;
+  font-weight: bold;
+  padding: 6px 12px;
+  background: #ff6600;
+  color: #fff;
+  border: 1px solid #ff6600;
+  cursor: pointer;
+}
+.shareBtn:hover { background: #e55a00; border-color: #e55a00; }
+.shareBtnGhost {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 9pt;
+  padding: 6px 12px;
+  background: #fff;
+  color: #000;
+  border: 1px solid #d6d2c0;
+  cursor: pointer;
+}
+.shareBtnGhost:hover { background: #f6f6ef; }
+.shareFlash {
+  margin-top: 6px;
+  font-size: 8pt;
+  color: #2c7a2c;
+}
+
+/* ───── Predictions page (HN front page vs us) — densified.
+   Same typography contract as aboutBody: hard-pin Verdana 10pt so headings
+   inherit, then style each section explicitly. */
+.predictionsBody {
+  padding: 12px 8px;
+  font-size: 10pt;
+  line-height: 1.45;
+  font-family: Verdana, Geneva, sans-serif;
+  color: #000;
+  max-width: 95ex;
+}
+.predictionsBody h1, .predictionsBody h2, .predictionsBody h3 {
+  font-size: 10pt;
+  font-weight: bold;
+  margin: 0;
+}
+.predictionsHero {
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 4px 0 4px;
+}
+.predictionsSub {
+  font-size: 9pt;
+  color: #828282;
+  margin-bottom: 12px;
+  line-height: 1.45;
+}
+.predictionsSub a { color: #828282; text-decoration: underline; }
+.predictionsSub a:hover { color: #ff6600; }
+
+.calibStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  padding: 10px 12px;
+  border: 1px solid #d6d2c0;
+  background: #fff;
+  margin-bottom: 4px;
+}
+.calibCell {
+  display: flex;
+  flex-direction: column;
+  min-width: 72px;
+}
+.calibLabel {
+  font-size: 8pt;
+  color: #828282;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+.calibValue {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #000;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.calibValueGood { color: #2c7a2c; }
+.calibValueBad { color: #a85537; }
+.calibAnchor {
+  font-size: 8pt;
+  color: #828282;
+  line-height: 1.35;
+  margin-top: 3px;
+  max-width: 20ch;
+}
+.calibAnchor a { color: #828282; text-decoration: underline; }
+.calibAnchor a:hover { color: #ff6600; }
+.calibFootnote {
+  font-size: 8pt;
+  color: #828282;
+  line-height: 1.5;
+  padding: 6px 12px 0;
+}
+
+.frontpageMore {
+  margin-top: 4px;
+  font-size: 9pt;
+}
+.frontpageMore > summary {
+  cursor: pointer;
+  color: #828282;
+  padding: 4px 0;
+  user-select: none;
+}
+.frontpageMore > summary:hover { color: #ff6600; }
+.frontpageMore[open] > summary { color: #444; }
+
+.callouts {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+.calloutCard {
+  border: 1px solid #d6d2c0;
+  background: #fff;
+  padding: 8px 10px;
+  font-size: 9pt;
+}
+.calloutLabel {
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.calloutLabelGood { color: #2c7a2c; }
+.calloutLabelBad { color: #a85537; }
+.calloutTitle { color: #000; line-height: 1.35; }
+.calloutMeta { font-size: 8pt; color: #828282; margin-top: 3px; line-height: 1.45; }
+
+.predTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+  font-size: 10pt;
+}
+.predTable td { vertical-align: top; padding: 6px 0; border-bottom: 1px dotted #eaefe6; }
+.predRank { width: 4ex; color: #828282; text-align: right; padding-right: 6px !important; font-size: 9pt; }
+.predTitle { color: #000; }
+.predTitle a { color: #000; text-decoration: none; }
+.predTitle a:hover { text-decoration: underline; color: #ff6600; }
+.predHost { color: #828282; font-size: 8.5pt; }
+.predMeta { font-size: 8pt; color: #828282; line-height: 1.5; margin-top: 2px; }
+.predMeta a { color: #828282; text-decoration: none; }
+.predMeta a:hover { text-decoration: underline; }
+.predCompareLine {
+  margin-top: 4px;
+  font-size: 9pt;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.predBar {
+  display: inline-flex;
+  letter-spacing: -1px;
+  font-size: 11pt;
+  line-height: 1;
+}
+.predLabel { color: #828282; font-size: 8pt; font-family: Verdana, Geneva, sans-serif; }
+.predValue { color: #000; font-weight: bold; }
+.predValueOurs { color: #ff6600; }
+.predDelta { font-size: 8pt; color: #828282; font-family: Verdana, Geneva, sans-serif; }
+.predDeltaUnder { color: #2c7a2c; }   /* HN crushed our prediction — we underestimated */
+.predDeltaOver  { color: #a85537; }   /* we overestimated; HN didn't bite */
+
+.honestyBlock {
+  margin-top: 18px;
+  padding: 10px 12px;
+  background: #f6f6ef;
+  border: 1px dotted #d6d2c0;
+  font-size: 8.5pt;
+  color: #444;
+  line-height: 1.55;
+  max-width: 80ex;
+}
+
+/* Two-column grids extracted from inline styles so they can collapse on
+   mobile. */
+.top10Grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+/* Unified HN-top-10 vs our-rank comparison table — single column of
+   stories, our verdict in a side column. */
+.top10Compare {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 4px;
+}
+.top10Compare th,
+.top10Compare td {
+  padding: 6px 8px;
+  font-size: 9pt;
+  vertical-align: top;
+  border-bottom: 1px solid #ebe9dc;
+}
+.top10Compare a { color: inherit; text-decoration: none; }
+.top10Compare a:hover { color: #ff6600; text-decoration: underline; }
+.storyFacts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0 14px;
+  font-size: 9pt;
+  border: 1px solid #d6d2c0;
+  padding: 10px;
+  background: #fff;
+}
+.snapshotTable td,
+.snapshotTable th {
+  padding: 4px 6px;
+}
+.colMobileHide { /* hidden under @media (max-width: 560px) below */ }
+
+/* ---------------------------------------------------------------------
+   Mobile (≤ 560px). HN's 2007 chrome doesn't have a mobile story; we
+   add one without breaking the joke. Goal: every page reads on iPhone
+   without horizontal scroll, every tap target ≥ 32px, every data table
+   stays scannable.
+
+   560px instead of 480px so the small-tablet / large-phone landscape
+   case (≤ 568px) lands in the mobile bucket; desktop tablet portrait
+   (768px+) stays on the wide layout.
+   --------------------------------------------------------------------- */
+@media (max-width: 560px) {
+  /* Frames already have small horizontal padding via .pageBody. Just
+     remove the ex-based max-width so we never compute a width smaller
+     than the viewport on narrow phones. */
+  .frame,
+  .frameWide {
+    max-width: 100%;
+  }
+
+  /* Top bar nav: let it wrap onto its own line under the logo. */
+  .topbarTable .navCell {
+    font-size: 9pt;
+    line-height: 1.5;
+  }
+  .topbarTable .titleCell {
+    font-size: 10pt;
+  }
+
+  /* Hero — give the headline room to breathe but don't let it dwarf
+     the screen. */
+  .heroTitle,
+  .predictionsHero {
+    font-size: 18pt;
+    line-height: 1.25;
+  }
+
+  /* Submit form — the 50ex inputs are wider than viewport. Drop to
+     100% width and let the labels stack visually via td:block. */
+  .submitForm input[type="text"],
+  .submitForm textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .submitForm table { width: 100%; }
+  .submitForm td:first-child {
+    /* Keep the label column narrow but visible. */
+    width: 44px;
+    vertical-align: top;
+    padding-top: 8px;
+  }
+
+  /* Side-by-side top-10 proof + headline-facts grid — single column
+     on mobile so titles aren't crushed into 6+ wrapped lines. */
+  .top10Grid,
+  .storyFacts {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  /* Callouts (best call / biggest miss) — single column. The
+     side-by-side reads as a comparison; stacked reads as a list. */
+  .callouts {
+    grid-template-columns: 1fr;
+  }
+
+  /* Calibration strip — tighten gap, drop value font-size one notch
+     so all four cells fit on a phone without wrapping individual
+     numbers. */
+  .calibStrip {
+    gap: 10px 16px;
+    padding: 8px 10px;
+  }
+  .calibValue { font-size: 12pt; }
+  .calibAnchor { max-width: none; }
+
+  /* Crossover receipts table — on mobile we hide the scored-on-Foresyn
+     and posted-on-HN timestamp columns (lead vs HN already encodes the
+     time relationship) and rebalance the remaining four. The padding +
+     8pt font lets numeric cells like "1.4 h before HN" fit on one
+     line. */
+  .crossoverTable td,
+  .crossoverTable th {
+    padding: 5px 4px;
+    font-size: 8pt;
+  }
+  .crossoverTable col.title { width: 48%; }
+  .crossoverTable col.pred,
+  .crossoverTable col.peak  { width: 14%; }
+  .crossoverTable col.lead  { width: 24%; }
+
+  /* Snapshot timeline table — six columns is too dense for 390px.
+     Hide HN-rank and front-page-prob; the headline facts above already
+     surface "Reached HN top-3 / top-10". */
+  .colMobileHide { display: none; }
+  .snapshotTable td,
+  .snapshotTable th { padding: 3px 4px; font-size: 8pt; }
+
+  /* Honesty + footnote blocks — kill the ex-based max-width that
+     produced extra whitespace on the right of the viewport. */
+  .honestyBlock,
+  .calibFootnote { max-width: 100%; }
+
+  /* Item-list subtext: HN's 7pt subtext is too small to tap; bump
+     slightly so the comments link is reachable. */
+  .subtext { font-size: 8pt; line-height: 1.5; }
+
+  /* Frontpage "see more" disclosure summary needs a comfortable tap
+     target. */
+  .frontpageMore > summary {
+    padding: 8px 4px;
+    font-size: 9.5pt;
+  }
+}
+
+/* Very narrow phones (≤ 360px — iPhone SE, older Android). One more
+   step down on dense metric strips. */
+@media (max-width: 360px) {
+  .calibStrip { gap: 8px 12px; }
+  .calibValue { font-size: 11pt; }
+  .predictionsHero,
+  .heroTitle { font-size: 16pt; }
+}
